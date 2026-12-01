@@ -1,6 +1,7 @@
-# lab-book
+//lab-book//
 
 #include <stdio.h>
+
 
 int main()
 {
